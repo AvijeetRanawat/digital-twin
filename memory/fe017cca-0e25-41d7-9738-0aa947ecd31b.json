@@ -1,0 +1,18 @@
+[
+  {
+    "role": "user",
+    "content": "hi i am alex"
+  },
+  {
+    "role": "assistant",
+    "content": "Hi Alex! How can I assist you today?"
+  },
+  {
+    "role": "user",
+    "content": "who am I>"
+  },
+  {
+    "role": "assistant",
+    "content": "You're Alex! If you meant something different or have a specific question you’d like me to answer about yourself, feel free to clarify!"
+  }
+]

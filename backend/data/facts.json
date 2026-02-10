@@ -1,0 +1,22 @@
+{
+    "full_name": "Avijeet Ranawat",
+    "name": "Avijeet",
+    "current_role": "Senior AI Engineer",
+    "location": "New York, NY",
+    "email": "avijeet96@gmail.com",
+    "linkedin": "linkedin.com/in/avijeetranawat",
+    "specialties": [
+      "LLM-based applications",
+      "RAG pipelines",
+      "Multi-agent orchestration",
+      "Model monitoring"
+    ],
+    "years_experience": 6,
+    "education": [
+        {
+          "degree": "Master of Science in Computer Science",
+          "institution": "Georgia Institute of Technology",
+          "year": "2024"
+        }
+      ]
+  }
